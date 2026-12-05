@@ -54,8 +54,8 @@ def load_ml_outputs():
     customers = pd.read_csv("data/processed/customer_segments_churn.csv")
     return forecasts, inventory, customers
 
-st.title("?? End-to-End Retail Analytics & ML Platform (Olist)")
-st.markdown("**Architecture:** PostgreSQL 18 • dbt Star Schema • LightGBM Forecasting • K-Means & Random Forest Churn • MLflow")
+st.title("End-to-End Retail Analytics & ML Platform (Olist)")
+st.markdown("**Architecture:** PostgreSQL 18 â€¢ dbt Star Schema â€¢ LightGBM Forecasting â€¢ K-Means & Random Forest Churn â€¢ MLflow")
 
 try:
     monthly_df = load_orders_summary()
@@ -65,10 +65,10 @@ except Exception as e:
     st.stop()
 
 tab1, tab2, tab3, tab4 = st.tabs([
-    "?? Executive KPIs",
-    "?? Demand Forecasting & Inventory",
-    "?? Customer Segmentation & Churn",
-    "?? Live Retention Simulator"
+    "Executive KPIs",
+    "Demand Forecasting & Inventory",
+    "Customer Segmentation & Churn",
+    "Live Retention Simulator"
 ])
 
 # --- TAB 1: EXECUTIVE OVERVIEW ---
@@ -148,4 +148,4 @@ with tab4:
     elif risk_score > 0.40:
         st.info("Recommended Action: Enroll in loyalty points campaign & personalized category recommendations.")
     else:
-        st.success("Recommended Action: Healthy retention profile — invite to referral / VIP tier.")
+        st.success("Recommended Action: Healthy retention profile â€” invite to referral / VIP tier.")
