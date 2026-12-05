@@ -11,7 +11,7 @@ load_dotenv()
 
 st.set_page_config(
     page_title="Olist Retail Analytics & ML Platform",
-    page_icon="??",
+    page_icon="",
     layout="wide"
 )
 
