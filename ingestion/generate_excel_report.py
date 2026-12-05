@@ -80,7 +80,7 @@ def build_excel_workbook():
     # --- TAB 1: EXECUTIVE SUMMARY (Dynamic Excel Formulas) ---
     ws_exec = wb.active
     ws_exec.title = "Executive_Summary"
-    ws_exec["A1"] = "OLIST RETAIL ANALYTICS — EXECUTIVE SUMMARY REPORT"
+    ws_exec["A1"] = "OLIST RETAIL ANALYTICS â€” EXECUTIVE SUMMARY REPORT"
     ws_exec["A1"].font = Font(size=14, bold=True, color="1F4E78")
 
     kpis = [
